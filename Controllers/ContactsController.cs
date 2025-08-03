@@ -16,7 +16,7 @@ namespace ContactsApi.Controllers
             _contactService = contactService;
         }
 
-        // GET /api/contacts?page=1&limit=10&query=someName
+        
         [HttpGet]
         public async Task<ActionResult<IEnumerable<ContactDto>>> GetAll(
             [FromQuery] int page = 1,
@@ -27,7 +27,7 @@ namespace ContactsApi.Controllers
             return Ok(contacts);
         }
 
-        // GET /api/contacts/{id}
+        
         [HttpGet("{id}")]
         public async Task<ActionResult<ContactDto>> GetById(Guid id)
         {
@@ -35,7 +35,7 @@ namespace ContactsApi.Controllers
             return Ok(contact);
         }
 
-        // POST /api/contacts
+        
         [HttpPost]
         public async Task<ActionResult<ContactDto>> Create([FromBody] CreateContactDto dto)
         {
@@ -43,7 +43,7 @@ namespace ContactsApi.Controllers
             return CreatedAtAction(nameof(GetById), new { id = created.Id }, created);
         }
 
-        // PUT /api/contacts/{id}
+    
         [HttpPut("{id}")]
         public async Task<IActionResult> Update(Guid id, [FromBody] UpdateContactDto dto)
         {
@@ -51,7 +51,7 @@ namespace ContactsApi.Controllers
             return NoContent();
         }
 
-        // PATCH /api/contacts/{id}
+        
         [HttpPatch("{id}")]
         public async Task<IActionResult> Patch(Guid id, [FromBody] PatchContactDto dto)
         {
@@ -59,7 +59,7 @@ namespace ContactsApi.Controllers
             return NoContent();
         }
 
-        // DELETE /api/contacts/{id}
+        
         [HttpDelete("{id}")]
         public async Task<IActionResult> Delete(Guid id)
         {

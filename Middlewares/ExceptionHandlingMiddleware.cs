@@ -17,7 +17,7 @@ namespace ContactsApi.Middleware
         {
             try
             {
-                await _next(context); // Pass control to next middleware
+                await _next(context); 
             }
             catch (Exception ex)
             {

@@ -28,7 +28,7 @@ namespace ContactsApi.Filters
 
         public void OnActionExecuted(ActionExecutedContext context)
         {
-            // No action needed after execution
+           
         }
     }
 }
