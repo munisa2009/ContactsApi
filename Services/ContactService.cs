@@ -1,7 +1,6 @@
 using ContactsApi.Models;
 using ContactsApi.Dtos;
 using ContactsApi.Exceptions;
-
 using System.Data.Common;
 using System.ComponentModel.DataAnnotations;
 using System.Net.Sockets;

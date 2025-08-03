@@ -1,6 +1,7 @@
-using FluentValidation;
 using ContactsApi.Dtos;
 using ContactsApi.Services;
+using FluentValidation;
+using FluentValidation.AspNetCore;
 
 namespace ContactsApi.Validators
 {
